@@ -2,7 +2,7 @@
 
 | Name | Email | Phone | GitHub ID | Col1 | Col2 | Col3 |
 |---|---|---|---|---|---|---|
-| Aarav Tiwari | aarav101110@gmail.com | 9146392131 | @aaravtiwati101110 |  |  |  |
+| Aarav Tiwari | aarav101110@gmail.com | 9146392131 | @aaravtiwari101110 |  |  |  |
 | Jenish Tushar Prajapati | tush.rp@gmail.com | 7498835647 |@Jenishtp11 |  |  |  |
 | Shourya Shrivastava | shrivastavashourya11@gmail.com | 9226437665 |@Shourya18611  |  |  |  |
 | Swarav Goyal | swaravgoyal@gmail.com | 7506375578 | @swaravgoyal-art  |  |  |  |
