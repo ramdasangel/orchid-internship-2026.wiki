@@ -8,9 +8,9 @@
 | Swarav Goyal | swaravgoyal@gmail.com | 7506375578 | @swaravgoyal-art  |G10  |  |  |
 | Vaishant Routh | gayatrikhuntia@gmail.com | 9892522324 |@vaishant2011  |G10  |  |  |
 | Arjun Nitin Deshmukh | arjund12nice@gmail.com | 9423340129 |@arjundeshmukh7751-lgtm  | G10 |  |  |
-| Vivaan Bhatia | bhatia.vivaan@outlook.com | 8558988349 | @dynamo-15 | G10 |  |  |
+| Vivaan Bhatia | bhatia.vivaan@outlook.com | 8558988349 | @dynamo-15 | G10 |  |Go Air - GTF engine Case Study  |
 | Shaivya Gour | shaivyagour26@gmail.com | 8411901100 |@shaiv2611  | G12 |  |  |
-| Sia Shukla | sia2cuteshukla@gmail.com | 8530419009 | @sia009 |G12  |  |  |
-| Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |@anmolg762  |G12  |  |  |
-| Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 | G10 |  |  |
-| Tulika Deshmukh | thatsmetulika@gmail.com | 9168275050 | @TulikaDeshmukh | G10 |  |  |
+| Sia Shukla | sia2cuteshukla@gmail.com | 8530419009 | @sia009 |G12  |  | Book as Research - iWoz by Steve Wozniak |
+| Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |@anmolg762  |G12  |  | Book as Research - India’s Railway Man: A Biography of E. Sreedharan |
+| Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 | G10 |  |Web design evaluation - 10 websites sell artistic products |
+| Tulika Deshmukh | thatsmetulika@gmail.com | 9168275050 | @TulikaDeshmukh | G10 |  |Book as Research - Sometimes Brilliant |
