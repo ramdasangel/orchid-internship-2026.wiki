@@ -9,7 +9,7 @@
 | Vaishant Routh | gayatrikhuntia@gmail.com | 9892522324 |@vaishant2011  |G10  |  |Web design evaluation - 5–6 laptop company websites |
 | Arjun Nitin Deshmukh | arjund12nice@gmail.com | 9423340129 |@arjundeshmukh7751-lgtm  | G10 |  | Book as Research -  I Too Had a Dream by Verghese Kurien |
 | Vivaan Bhatia | bhatia.vivaan@outlook.com | 8558988349 | @dynamo-15 | G10 |  |Go Air - GTF engine Case Study  |
-| Shaivya Gour | shaivyagour26@gmail.com | 8411901100 |@shaiv2611  | G12 |  |  |
+| Shaivya Gour | shaivyagour26@gmail.com | 8411901100 |@shaiv2611  | G12 |  | Book as Research -  Reaching for the Moon by Katherine Johnson |
 | Sia Shukla | sia2cuteshukla@gmail.com | 8530419009 | @sia009 |G12  |  | Book as Research - iWoz by Steve Wozniak |
 | Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |@anmolg762  |G12  |  | Book as Research - India’s Railway Man: A Biography of E. Sreedharan |
 | Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 | G10 |  |Web design evaluation - 10 websites sell artistic products |
