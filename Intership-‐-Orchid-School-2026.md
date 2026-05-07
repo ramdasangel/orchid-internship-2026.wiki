@@ -1,6 +1,6 @@
 # Interns Contact List
 
-| Name | Email | Phone | GitHub ID | Col1 | Col2 | Col3 |
+| Name | Email | Phone | GitHub ID | Grade | Plan for Future | Assignment |
 |---|---|---|---|---|---|---|
 | Aarav Tiwari | aarav101110@gmail.com | 9146392131 | @aaravtiwari101110 |  |  |  |
 | Jenish Tushar Prajapati | tush.rp@gmail.com | 7498835647 |@Jenishtp11 |  |  |  |
