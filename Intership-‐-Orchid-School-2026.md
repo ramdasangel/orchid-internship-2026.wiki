@@ -13,3 +13,4 @@
 | Sia Shukla | sia2cuteshukla@gmail.com | 8530419009 | @sia009 |G12  |  |  |
 | Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |@anmolg762  |G12  |  |  |
 | Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 | G10 |  |  |
+| Tulika Deshmukh | thatsmetulika@gmail.com | 9168275050 | @TulikaDeshmukh | G10 |  |  |
