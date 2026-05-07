@@ -11,5 +11,5 @@
 | Vivaan Bhatia | bhatia.vivaan@outlook.com | 8558988349 | @dynamo-15 |  |  |  |
 | Shaivya Gour | shaivyagour26@gmail.com | 8411901100 |@shaiv2611  |  |  |  |
 | Sia Shukla | sia2cuteshukla@gmail.com | 8530419009 | @sia009 |  |  |  |
-| Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |  |  |  |  |
+| Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |@anmolg762  |  |  |  |
 | Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 |  |  |  |
