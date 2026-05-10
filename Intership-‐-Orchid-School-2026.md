@@ -12,5 +12,7 @@
 | Shaivya Gour | shaivyagour26@gmail.com | 8411901100 |@shaiv2611  | G12 |  | Book as Research -  Reaching for the Moon by Katherine Johnson |
 | Sia Shukla | sia2cuteshukla@gmail.com | 8530419009 | @sia009 |G12  | Comp. Science Engg | Book as Research - iWoz by Steve Wozniak |
 | Anmol Gangrade | anmolgangrade.6@gmail.com | 9270291720 |@anmolg762  |G12  |  | Book as Research - India’s Railway Man: A Biography of E. Sreedharan |
-| Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 | G10 |  |Web design evaluation - 10 websites sell artistic products |
-| Tulika Deshmukh | thatsmetulika@gmail.com | 9168275050 | @TulikaDeshmukh | G10 |  |Book as Research - Sometimes Brilliant |
+| Vinay Bobde | iamvinay.bobade@gmail.com | 9552509040 | @Vinay3111 | G10 |  | Web design evaluation - 10 websites sell artistic products |
+| Tulika Deshmukh | thatsmetulika@gmail.com | 9168275050 | @TulikaDeshmukh | G10 |  | Book as Research - Sometimes Brilliant |
+| Arin Raje | arinraje2009@gmail.com | 8956312992 | @arinraje2009-arch | G12 |  |  |
+| Sia Chaturvedi | siachat0510@gmail.com | 9359317382 | @siachaturvedi | G12 |  | Book as Research - Business Maharajas by Gita Piramal |
