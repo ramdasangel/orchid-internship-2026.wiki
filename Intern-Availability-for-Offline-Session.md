@@ -70,11 +70,11 @@
     </tr>
     <!-- Row 8 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Tulika Deshmukh</td>
+      <td>Baner Pashan Link Road</td>
+      <td>Not Confirmed</td>
+      <td>Available</td>
+      <td>Available on Sunday</td>
     </tr>
     <!-- Row 9 -->
     <tr>
