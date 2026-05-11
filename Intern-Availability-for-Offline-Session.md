@@ -18,7 +18,7 @@
       <td>Baner</td>
       <td>Unavailable</td>
       <td>Unavailable</td>
-      <td>Available at all times</td>
+      <td>Available</td>
     </tr>
     <!-- Row 2 -->
     <tr>
@@ -32,9 +32,9 @@
     <tr>
       <td>Shaivya Gour</td>
       <td>Baner Pashan Link Road</td>
-      <td>Available at all times</td>
-      <td>Available at all times</td>
-      <td>Available at all times</td>
+      <td>Available</td>
+      <td>Available</td>
+      <td>Available</td>
     </tr>
     <!-- Row 4 -->
     <tr>
@@ -58,15 +58,15 @@
       <td>Baner</td>
       <td>Available til 4:00 P.M.</td>
       <td>Available til 4:00 P.M.</td>
-      <td>Not Confirmed</td>
+      <td>Unavailable</td>
     </tr>
     <!-- Row 7 -->
     <tr>
       <td>Aarav Chhaparwal</td>
       <td>Baner</td>
-      <td>Available at all times</td>
-      <td>Available at all times</td>
-      <td>Available at all times</td>
+      <td>Available</td>
+      <td>Available</td>
+      <td>Available</td>
     </tr>
     <!-- Row 8 -->
     <tr>
