@@ -78,11 +78,11 @@
     </tr>
     <!-- Row 9 -->
     <tr>
+      <td>Vinay Bobade</td>
       <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Unavailable</td>
+      <td>Unavailable</td>
+      <td>Available from Monday</td>
     </tr>
     <!-- Row 10 -->
     <tr>
