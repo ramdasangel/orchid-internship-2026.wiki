@@ -22,51 +22,51 @@
     </tr>
     <!-- Row 2 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Sia Shukla</td>
+      <td>Balewadi High Street</td>
+      <td>Currently Unavailable</td>
+      <td>Available</td>
+      <td>Not confirmed</td>
     </tr>
     <!-- Row 3 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Shaivya Gour</td>
+      <td>Baner Pashan Link Road</td>
+      <td>Available at all times</td>
+      <td>Available at all times</td>
+      <td>Available at all times</td>
     </tr>
     <!-- Row 4 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Sia Chaturvedi</td>
+      <td>Baner</td>
+      <td>Available after 2:30 P.M.</td>
+      <td>Available til 4:15 P.M.</td>
+      <td>Unavailable</td>
     </tr>
     <!-- Row 5 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Anmol Gangrade</td>
+      <td>Baner</td>
+      <td>Available til 3:00 P.M.</td>
+      <td>Available til 3:00 P.M.</td>
+      <td>Available til 3:00 P.M.</td>
     </tr>
     <!-- Row 6 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Arjun Deshmukh</td>
+      <td>Baner</td>
+      <td>Available til 4:00 P.M.</td>
+      <td>Available til 4:00 P.M.</td>
+      <td>Not Confirmed</td>
     </tr>
     <!-- Row 7 -->
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Aarav Chhaparwal</td>
+      <td>Baner</td>
+      <td>Available at all times</td>
+      <td>Available at all times</td>
+      <td>Available at all times</td>
     </tr>
     <!-- Row 8 -->
     <tr>
