@@ -41,23 +41,23 @@
       <td>Sia Chaturvedi</td>
       <td>Baner</td>
       <td>Available after 2:30 P.M.</td>
-      <td>Available til 4:15 P.M.</td>
+      <td>Available until 4:15 P.M.</td>
       <td>Unavailable</td>
     </tr>
     <!-- Row 5 -->
     <tr>
       <td>Anmol Gangrade</td>
       <td>Baner</td>
-      <td>Available til 3:00 P.M.</td>
-      <td>Available til 3:00 P.M.</td>
-      <td>Available til 3:00 P.M.</td>
+      <td>Available until 3:00 P.M.</td>
+      <td>Available until 3:00 P.M.</td>
+      <td>Available until 3:00 P.M.</td>
     </tr>
     <!-- Row 6 -->
     <tr>
       <td>Arjun Deshmukh</td>
       <td>Baner</td>
-      <td>Available til 4:00 P.M.</td>
-      <td>Available til 4:00 P.M.</td>
+      <td>Available until 4:00 P.M.</td>
+      <td>Available until 4:00 P.M.</td>
       <td>Unavailable</td>
     </tr>
     <!-- Row 7 -->
