@@ -16,3 +16,4 @@
 | Tulika Deshmukh | thatsmetulika@gmail.com | 9168275050 | @TulikaDeshmukh | G10 |  | Book as Research - Sometimes Brilliant |
 | Arin Raje | arinraje2009@gmail.com | 8956312992 | @arinraje2009-arch | G12 |  |  |
 | Sia Chaturvedi | siachat0510@gmail.com | 9359317382 | @siachaturvedi | G12 |  | Book as Research - Business Maharajas by Gita Piramal |
+| Aarav Chhaparwal | aaravrchhaparwal@gmail.com | 9527511315 | @optimusprime803 | G10 |  | Book as Research - Bulls, bears and other beasts |
