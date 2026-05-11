@@ -6,7 +6,7 @@
 | Jenish Tushar Prajapati | tush.rp@gmail.com | 7498835647 |@Jenishtp11 |G10  |  | Web design evaluation -10 websites that sell DIY robotics kits |
 | Shourya Shrivastava | shrivastavashourya11@gmail.com | 9226437665 |@Shourya18611  | G10 |  | Web design evaluation - 5 car company websites  |
 | Swarav Goyal | swaravgoyal@gmail.com | 7506375578 | @swaravgoyal-art  |G10  |  | Web design evaluation - 25 clothing company websites |
-| Vaishant Routh | gayatrikhuntia@gmail.com | 9892522324 |@vaishant2011  |G10  |  |Web design evaluation - 5–6 laptop company websites |
+| Vaishant Routh | routhvaishant@gmail.com | 9892522324 |@vaishant2011  |G10  |  |Web design evaluation - 5–6 laptop company websites |
 | Arjun Nitin Deshmukh | arjund12nice@gmail.com | 9423340129 |@arjundeshmukh7751-lgtm  | G10 |  | Book as Research -  I Too Had a Dream by Verghese Kurien |
 | Vivaan Bhatia | bhatia.vivaan@outlook.com | 8558988349 | @dynamo-15 | G10 |  |Go Air - GTF engine Case Study  |
 | Shaivya Gour | shaivyagour26@gmail.com | 8411901100 |@shaiv2611  | G12 |  | Book as Research -  Reaching for the Moon by Katherine Johnson |
