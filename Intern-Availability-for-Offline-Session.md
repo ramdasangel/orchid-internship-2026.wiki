@@ -79,7 +79,7 @@
     <!-- Row 9 -->
     <tr>
       <td>Vinay Bobade</td>
-      <td></td>
+      <td>Balewadi</td>
       <td>Unavailable</td>
       <td>Unavailable</td>
       <td>Available from Monday</td>
