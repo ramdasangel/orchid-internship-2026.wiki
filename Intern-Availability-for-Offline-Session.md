@@ -72,7 +72,7 @@
     <tr>
       <td>Tulika Deshmukh</td>
       <td>Baner Pashan Link Road</td>
-      <td>Not Confirmed</td>
+      <td>Available from 1:00 P.M. to 5:00 P.M./td>
       <td>Available</td>
       <td>Available on Sunday</td>
     </tr>
