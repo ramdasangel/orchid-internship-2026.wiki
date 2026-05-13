@@ -34,7 +34,7 @@
       <td>Baner Pashan Link Road</td>
       <td>Available</td>
       <td>Available</td>
-      <td>Available</td>
+      <td>Available after 1:30 P.M.</td>
     </tr>
     <!-- Row 4 -->
     <tr>
